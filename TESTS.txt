@@ -1,0 +1,57 @@
+PostgreSQL 16.2 | Django | isolated test DB
+  Applying usersessions.0001_initial...test_admin (core.tests.Academy.test_admin) ... ok
+test_billing (core.tests.Academy.test_billing) ... ok
+test_call (core.tests.Academy.test_call) ... ok
+test_cross_tenant (core.tests.Academy.test_cross_tenant) ... ok
+test_csrf (core.tests.Academy.test_csrf) ... ok
+test_email (core.tests.Academy.test_email) ... ok
+test_exam (core.tests.Academy.test_exam) ... ok
+test_google_redirect (core.tests.Academy.test_google_redirect) ... ok
+test_holdem (core.tests.Academy.test_holdem) ... ok
+test_local_performance (core.tests.Academy.test_local_performance) ... ok
+test_math (core.tests.Academy.test_math) ... ok
+test_mfa (core.tests.Academy.test_mfa) ... ok
+test_org (core.tests.Academy.test_org) ... ok
+test_pages (core.tests.Academy.test_pages) ... ok
+test_practice (core.tests.Academy.test_practice) ... ok
+test_promotion_access (core.tests.Academy.test_promotion_access) ... ok
+test_quiz_schedule (core.tests.Academy.test_quiz_schedule) ... ok
+test_rate_limit (core.tests.Academy.test_rate_limit) ... ok
+test_reminders (core.tests.Academy.test_reminders) ... ok
+test_support_and_privacy (core.tests.Academy.test_support_and_privacy) ... ok
+test_sync (core.tests.Academy.test_sync) ... ok
+test_tables (core.tests.Academy.test_tables) ... ok
+test_team_invite (core.tests.Academy.test_team_invite) ... ok
+test_training_program (core.tests.Academy.test_training_program) ... ok
+test_trial (core.tests.Academy.test_trial) ... ok
+test_webhook (core.tests.Academy.test_webhook) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 9.022s
+
+OK
+Destroying test database for alias 'default' ('test_dealer')...
+ OK
+System check identified no issues (0 silenced).
+/ median 49.2 ms, p95 61.4 ms
+/learn/ median 26.4 ms, p95 33.1 ms
+/rank/ median 16.1 ms, p95 26.3 ms
+/floor/ median 15.2 ms, p95 52.3 ms
+Chromium | temporary SQLite
+320 568 {'x': 109.796875, 'y': 495, 'width': 182.390625, 'height': 46}
+390 844 {'x': 112.59375, 'y': 765, 'width': 246.796875, 'height': 46}
+768 1024 {'x': 205.984375, 'y': 945, 'width': 438, 'height': 46}
+1366 850 {'x': 521, 'y': 606.96875, 'width': 406, 'height': 46}
+browser errors []
+Offline sync passed
+System check identified some issues:
+
+WARNINGS:
+?: (security.W005) You have not set the SECURE_HSTS_INCLUDE_SUBDOMAINS setting to True. Without this, your site is potentially vulnerable to attack via an insecure connection to a subdomain. Only set this to True if you are certain that all subdomains of your domain should be served exclusively via SSL.
+?: (security.W021) You have not set the SECURE_HSTS_PRELOAD setting to True. Without this, your site cannot be submitted to the browser preload list.
+
+System check identified 2 issues (0 silenced).
+Original Node tests
+PASS 18000 rounds, 43244 prompts, all 22,100 three-card combinations and 110 Banker decisions.
+PASS session transitions, retries, timing, daily bonus, progress, rulebook and chip controls.
+PASS 2.0, live hands / dealing sequences / payout pairs { bj: 6000, deals: 6000, payouts: 18000 } mixed operations { '×': 4763, '+': 628, '−': 609 }
